@@ -116,7 +116,7 @@ A web project demonstrating frontend development with HTML, CSS, and JavaScript.
     <img alt="snake" src="https://raw.githubusercontent.com/ishva099/ishva099/output/github-snake.svg">
   </picture>
 </p>
----
+
 
 ## 🏆 GitHub Achievements
 
