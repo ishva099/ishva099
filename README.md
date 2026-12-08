@@ -28,7 +28,14 @@
 - 🔎 Explore my work: [GitHub Repositories](https://github.com/ishva099?tab=repositories).
 
 ---
+<h3 align="center">🐍 Feeding the snake, one commit at a time</h3>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ishva099/ishva099/output/github-snake-dark.svg">
+    <img alt="snake" src="https://raw.githubusercontent.com/ishva099/ishva099/output/github-snake.svg">
+  </picture>
+</p>
 ## 🛠️ Languages & Technologies
 
 ### Frontend Development
